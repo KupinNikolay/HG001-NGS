@@ -1,0 +1,21 @@
+name: hg001-core
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - openjdk=17
+  - fastqc=0.12.1
+  - sickle-trim=1.33
+  - fastp
+  - seqtk
+  - hisat2=2.2.3
+  - samtools
+  - htslib
+  - bcftools
+  - bedtools
+  - ucsc-liftover
+  - mosdepth
+  - gatk4=4.6.2.0
+  - multiqc

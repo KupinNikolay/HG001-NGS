@@ -1,0 +1,8 @@
+name: hg001-clair3
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - clair3=2.0.5
+  - clair3-illumina=2.0.0
